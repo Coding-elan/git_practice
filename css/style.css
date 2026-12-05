@@ -61,3 +61,29 @@ footer {
     font-size: 12px;
     color: #98a2b3;
 }
+
+/* Theme toggle button */
+#theme-toggle {
+    margin: 0 0 0 20px;
+    padding: 8px 12px;
+    background: transparent;
+    color: inherit;
+    border: 1px solid #888;
+}
+
+/* Light theme */
+body.light-mode {
+    background: #f5f4ef;
+    color: #242821;
+}
+
+body.light-mode nav,
+body.light-mode footer {
+    border-color: #dedfd6;
+}
+
+body.light-mode p,
+body.light-mode small,
+body.light-mode footer {
+    color: #74796e;
+}
