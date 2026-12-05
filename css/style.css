@@ -87,3 +87,17 @@ body.light-mode small,
 body.light-mode footer {
     color: #74796e;
 }
+
+button {
+    transition: transform 0.2s ease,
+        opacity 0.2s ease;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    opacity: 0.85;
+}
+
+button:active {
+    transform: translateY(0);
+}
