@@ -6,8 +6,8 @@ body {
     max-width: 1000px;
     margin: 0 auto;
     padding: 24px;
-    background: #f5f4ef;
-    color: #242821;
+    background: #15171c;
+    color: #f0f2f5;
     font-family: Arial, Helvetica, sans-serif;
 }
 
@@ -16,7 +16,7 @@ nav {
     justify-content: space-between;
     align-items: center;
     padding: 20px 0;
-    border-bottom: 1px solid #dedfd6;
+    border-bottom: 1px solid #353840;
 }
 
 nav a {
@@ -32,7 +32,7 @@ main {
 
 small {
     letter-spacing: 3px;
-    color: #7e8776;
+    color: #98a2b3;
 }
 
 h1 {
@@ -42,14 +42,14 @@ h1 {
 }
 
 p {
-    color: #74796e;
+    color: #98a2b3;
 }
 
 button {
     margin-top: 20px;
     padding: 12px 24px;
-    background: #303c2c;
-    color: white;
+    background: #818cf8;
+    color: #15171c;
     border: none;
     border-radius: 5px;
     cursor: pointer;
@@ -57,7 +57,7 @@ button {
 
 footer {
     padding: 20px 0;
-    border-top: 1px solid #dedfd6;
+    border-top: 1px solid #353840;
     font-size: 12px;
-    color: #838779;
+    color: #98a2b3;
 }
