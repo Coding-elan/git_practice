@@ -14,3 +14,5 @@ A simple website for learning Git and GitHub.
 - Understand version control
 - Practice branches and merging
 - Publish a website on GitHub Pages
+
+- fetch pull test
